@@ -1,0 +1,73 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif
+}
+
+.doctor
+{
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 50px;
+padding: 60px;
+background-color: white;
+min-height: 100vh;
+flex-wrap: wrap;
+}
+
+.ahmed
+{
+  flex: 1;
+  max-height: 600px;
+  margin-top: 60px;
+}
+
+.ahmed h1
+{
+  font-size: 50px;
+  color:rgb(112, 45, 162);
+  margin-bottom: 25px;
+}
+
+.ahmed p
+{
+font-size: 25px;
+color: rgb(81, 1, 147);
+line-height: 1.6;
+margin-bottom: 25px;
+}
+
+.button
+{
+  padding: 10px 25px;
+  background-color: rgb(172, 95, 245);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.button:hover
+{
+  background-color:rgb(188, 123, 192);
+}
+
+.doctor-img
+{
+  width: 500px;
+  height: 500px;
+  border: 10px solid rgb(155, 142, 251);
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.doctor-img img
+{
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
